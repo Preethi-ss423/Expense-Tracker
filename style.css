@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    padding:30px;
+}
+
+.container{
+    width:450px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.balance-box{
+    background:#4CAF50;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.summary{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+}
+
+.income,
+.expense{
+    width:48%;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+}
+
+.income{
+    background:#d4edda;
+}
+
+.expense{
+    background:#f8d7da;
+}
+
+.form{
+    display:flex;
+    flex-direction:column;
+}
+
+.form input,
+.form select,
+.form button{
+    margin-top:10px;
+    padding:10px;
+    font-size:16px;
+}
+
+button{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#45a049;
+}
+
+.history{
+    margin-top:20px;
+}
+
+.history ul{
+    list-style:none;
+}
+
+.history li{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    margin-top:8px;
+    background:#eeeeee;
+    border-radius:5px;
+}
+
+.chart{
+    margin-top:30px;
+}
